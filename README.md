@@ -70,7 +70,7 @@ Welcome to MiniMuse, a stylish, full-stack, Spotify-like music application built
 ### Local Setup
 1. **Clone the Repository:**
     ```bash
-    git clone [https://github.com/Ishteee/minimuse-frontend](https://github.com/Ishteee/minimuse-frontend)
+    git clone [https://github.com/Ishteee/minimuse-frontend]
     cd minimuse-frontend
     ```
 
