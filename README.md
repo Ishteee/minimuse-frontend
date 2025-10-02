@@ -6,6 +6,10 @@ Welcome to MiniMuse, a stylish, full-stack, Spotify-like music application built
 >
 > To make your evaluation process as seamless as possible, **the backend for this project has already been deployed on Render**. You do not need to run the Node.js server locally.
 >
+> The GitHub repository for the backend is available [here](https://github.com/Ishteee/minimuse-backend).
+>
+> After deploying the backend, the API calls in this frontend were updated to point to the Render deployment, so all requests go directly to the live backend.
+>
 > The provided APK is pre-configured to connect to this live backend automatically. This ensures you can explore the app's full functionality right away.
 
 ---
@@ -66,7 +70,7 @@ Welcome to MiniMuse, a stylish, full-stack, Spotify-like music application built
 ### Local Setup
 1. **Clone the Repository:**
     ```bash
-    git clone [https://github.com/your-username/minimuse-frontend.git](https://github.com/your-username/minimuse-frontend.git)
+    git clone [https://github.com/Ishteee/minimuse-frontend](https://github.com/Ishteee/minimuse-frontend)
     cd minimuse-frontend
     ```
 
