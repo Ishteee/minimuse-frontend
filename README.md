@@ -2,8 +2,6 @@
 
 Welcome to MiniMuse, a stylish, full-stack, Spotify-like music application built with Flutter. MiniMuse offers two distinct user profiles: **Listeners**, who can discover and stream music, and **Creators**, who can upload and manage their own tracks.
 
-
-
 > ### A Note for the Evaluator
 >
 > To make your evaluation process as seamless as possible, **the backend for this project has already been deployed on Render**. You do not need to run the Node.js server locally.
@@ -12,7 +10,7 @@ Welcome to MiniMuse, a stylish, full-stack, Spotify-like music application built
 
 ---
 
-### 🎥 Live Demo & Screenshots
+## 🎥 Live Demo & Screenshots
 
 *(**Developer Note:** Replace these placeholders with actual GIFs of your app in action. A GIF of the player transition or the Discovery feed is highly effective!)*
 
@@ -23,9 +21,9 @@ Welcome to MiniMuse, a stylish, full-stack, Spotify-like music application built
 
 ---
 
-### ✨ Features Implemented
+## ✨ Features Implemented
 
-#### (c) Listener Experience
+### Listener Experience
 - ✅ **Dynamic & Responsive Home Feed:** A multi-section "Home" view with a "Quick Picks" grid, "Recently Played," and "Featured Creator" carousels that adapt to screen size.
 - ✅ **Discovery Mode:** An alternative "Discovery" view presenting a shuffled grid of tracks for pure music exploration.
 - ✅ **Advanced Audio Player:** A beautiful, full-screen player with a blurred gradient background, draggable progress bar, and full playback controls (including working Shuffle and Repeat).
@@ -35,7 +33,7 @@ Welcome to MiniMuse, a stylish, full-stack, Spotify-like music application built
 - ✅ **Search & Browse:** A dedicated search screen with a "Browse All" section featuring dynamic, tappable genre cards that lead to genre-specific pages.
 - ✅ **Following System:** Users can follow (subscribe to) their favorite creators and view them in a dedicated "Following" screen.
 
-#### (c) Creator Experience
+### Creator Experience
 - ✅ **Responsive Creator Dashboard:** A stylish home base for creators to view key analytics like total plays and subscriber counts, which adapts cleanly to different screen sizes.
 - ✅ **Full Music Management:** A dedicated "My Music" screen with a clean list of all uploaded tracks, with edit and delete actions neatly tucked into a menu.
 - ✅ **Comprehensive Upload & Edit:** An intuitive upload screen allowing creators to provide a title, genre, and both audio and thumbnail files (via URL or direct file upload).
@@ -43,15 +41,15 @@ Welcome to MiniMuse, a stylish, full-stack, Spotify-like music application built
 
 ---
 
-### 🛠️ Packages Used & Why
+## 🛠️ Packages Used & Why
 
-#### (b) Core Packages
+### Core Packages
 - **`provider`**: Chosen for its simplicity and power in managing state reactively across the application, making it easy to keep the UI in sync.
 - **`audioplayers`**: A reliable and straightforward package for handling core audio playback (play, pause, seek).
 - **`http`**: The standard for making network requests to the backend API.
 - **`hive` / `hive_flutter`**: Selected for fast, native, key-value database storage on the device. Perfect for caching user data and creating playlists.
 
-#### (b) UI & Styling Packages
+### UI & Styling Packages
 - **`google_fonts`**: To ensure a consistent and stylish typography across the app.
 - **`flutter_animate`**: Used to create fluid, declarative animations that make the UI feel alive and responsive.
 - **`cached_network_image`**: Essential for efficiently loading and caching network images, which is critical for a media-heavy app like this.
@@ -59,51 +57,51 @@ Welcome to MiniMuse, a stylish, full-stack, Spotify-like music application built
 
 ---
 
-### 🚀 Run Instructions
+## 🚀 Run Instructions
 
-#### (a) Prerequisites
-   - Flutter SDK (version 3.x or higher).
-   - A code editor like VS Code or Android Studio.
+### Prerequisites
+- Flutter SDK (version 3.x or higher)
+- A code editor like VS Code or Android Studio
 
-#### (a) Local Setup
-1.  **Clone the Repository:**
+### Local Setup
+1. **Clone the Repository:**
     ```bash
     git clone [https://github.com/your-username/minimuse-frontend.git](https://github.com/your-username/minimuse-frontend.git)
     cd minimuse-frontend
     ```
 
-2.  **Set Up Environment Variables:**
-    This project uses Supabase for file storage.
-    - In the project root, create a file named `.env`.
-    - Add your Supabase URL and Anon Key:
-      ```
-      SUPABASE_URL=YOUR_SUPABASE_URL
-      SUPABASE_ANON_KEY=YOUR_SUPABASE_ANON_KEY
-      ```
+2. **Set Up Environment Variables:**  
+   This project uses Supabase for file storage.
+   - In the project root, create a file named `.env`.
+   - Add your Supabase URL and Anon Key:
+     ```env
+     SUPABASE_URL=YOUR_SUPABASE_URL
+     SUPABASE_ANON_KEY=YOUR_SUPABASE_ANON_KEY
+     ```
 
-3.  **Install Dependencies:**
+3. **Install Dependencies:**
     ```bash
     flutter pub get
     ```
 
-4.  **Run Code Generation (for Hive):**
+4. **Run Code Generation (for Hive):**
     ```bash
     flutter pub run build_runner build
     ```
 
-5.  **Run the App:**
+5. **Run the App:**
     ```bash
     flutter run
     ```
 
 ---
 
-### 📝 Assumptions & Clarifications
+## 📝 Assumptions & Clarifications
 
-#### (d) Assumptions
+### Assumptions
 - The primary focus of this project was on the **frontend UI/UX, animations, and state management**, as requested.
 - The backend authentication is simplified (name/password check) for demonstration purposes.
 - The user's listening history and playlists are stored locally on the device using Hive and are not synced across devices.
 
-#### (d) Gaps
+### Gaps
 - **Lock Screen Controls:** While initially explored, the native setup for background audio services was found to be complex and brittle. The decision was made to focus on perfecting the in-app experience rather than risk an unstable feature. The current implementation uses the `audioplayers` package, which does not support background execution.
