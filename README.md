@@ -16,12 +16,11 @@ Welcome to MiniMuse, a stylish, full-stack, Spotify-like music application built
 
 ## 🎥 Live Demo & Screenshots
 
-*(**Developer Note:** Replace these placeholders with actual GIFs of your app in action. A GIF of the player transition or the Discovery feed is highly effective!)*
-
-| Full Player with Dynamic Gradient | Responsive Listener Home Screen | Creator Dashboard |
-| :---: | :---: | :---: |
-|  |  |  |
-| *The full-screen player features a beautiful gradient background that dynamically adapts to the album art.* | *The home screen is fully responsive, providing an optimal experience on both phones and tablets.* | *Creators get a clean, responsive dashboard to view analytics and manage their music.* |
+| ![Screenshot 1](https://github.com/user-attachments/assets/195f8b16-844f-46e8-a43d-fea8f14b8d9f) | ![Screenshot 2](https://github.com/user-attachments/assets/d974a67a-51b0-48c6-9006-f9c04fd78c62) | ![Screenshot 3](https://github.com/user-attachments/assets/46d3d48b-2265-4210-ac31-36a763bc7ba3) | ![Screenshot 4](https://github.com/user-attachments/assets/dcc3148d-b3b8-45c7-9e21-5e0cc96f5b37) |
+| --- | --- | --- | --- |
+| ![Screenshot 5](https://github.com/user-attachments/assets/236c9183-deaf-4bdc-ad44-155bc4b4e66e) | ![Screenshot 6](https://github.com/user-attachments/assets/633b9c6f-dd03-428a-94a9-0ce0ec47748a) | ![Screenshot 7](https://github.com/user-attachments/assets/711a5118-a895-4198-83ec-b5adaedeb639) | ![Screenshot 8](https://github.com/user-attachments/assets/92f96ffc-671a-4956-bdb0-ac0d9a6c58ac) |
+| ![Screenshot 9](https://github.com/user-attachments/assets/e6169063-fb56-46fa-89b8-5874d6ac93b0) | ![Screenshot 10](https://github.com/user-attachments/assets/47a4fc05-55c2-44dd-ace1-bc4f224da867) | ![Screenshot 11](https://github.com/user-attachments/assets/ff263bd6-63e0-4cd9-8524-aae172240fd7) | ![Screenshot 12](https://github.com/user-attachments/assets/b6a06a40-911d-4e89-921d-3fb76c762b58) |
+| ![Screenshot 13](https://github.com/user-attachments/assets/9d384c05-f8e1-4548-8797-11ae9ccd7dd6) | ![Screenshot 14](https://github.com/user-attachments/assets/9c3c290e-7c47-455f-b439-5e9b8e375dcc) | ![Screenshot 15](https://github.com/user-attachments/assets/1ad4cd79-bf20-48fc-adf8-097efe8a87ea) | ![Screenshot 16](https://github.com/user-attachments/assets/ce647091-5675-4b79-9870-293ba607b7dc) |
 
 ---
 
